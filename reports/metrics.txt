@@ -1,0 +1,27 @@
+Training time: 2025-10-23T01:25:27.563626
+Accuracy: 0.9548
+
+                      precision    recall  f1-score   support
+
+         Cancel Trip       0.97      0.96      0.96       293
+ Cancellation Policy       0.98      0.95      0.97       287
+Carry On Luggage Faq       0.97      0.96      0.96       265
+       Change Flight       0.96      0.97      0.97       287
+Check In Luggage Faq       0.98      0.96      0.97       264
+          Complaints       0.98      0.95      0.96       303
+         Damaged Bag       0.95      0.99      0.97       278
+           Discounts       0.95      0.93      0.94       283
+          Fare Check       0.94      0.96      0.95       260
+       Flight Status       0.94      0.95      0.94       265
+        Flights Info       0.94      0.95      0.95       266
+           Insurance       0.96      0.98      0.97       279
+      Medical Policy       0.94      0.96      0.95       276
+         Missing Bag       0.95      0.94      0.94       277
+          Pet Travel       0.96      0.96      0.96       282
+Prohibited Items Faq       0.93      0.96      0.95       273
+   Seat Availability       0.94      0.92      0.93       284
+   Sports Music Gear       0.95      0.95      0.95       278
+
+            accuracy                           0.95      5000
+           macro avg       0.95      0.95      0.95      5000
+        weighted avg       0.95      0.95      0.95      5000
